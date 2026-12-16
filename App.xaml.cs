@@ -1,0 +1,1 @@
+using System.Windows; namespace WardLauncher; public partial class App : Application { }
